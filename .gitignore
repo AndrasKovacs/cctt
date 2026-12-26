@@ -7,3 +7,4 @@
 TAGS
 .stack-work/
 *.lock
+!flake.lock
